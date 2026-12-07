@@ -14,7 +14,7 @@ python3 -m http.server -d public 8000
 
 1. Vercel dashboard → **Add New → Project** → import `Rhine-AI-Lab/basil-site`
    (grant the Vercel GitHub app access to this private repo if asked).
-2. Framework preset: **Other**. Build command: *none*. Output directory: `public`.
+2. Leave Root Directory as `./`. Framework, build command and output directory (`public`) come from `vercel.json`.
 3. Deploy. Every push to `main` redeploys; PRs get preview URLs.
 
 ## Domain (GoDaddy DNS)
