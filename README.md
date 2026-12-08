@@ -35,7 +35,7 @@ DNS stays on GoDaddy, so the JS beacon is used (no Cloudflare proxy needed).
 
 1. Cloudflare dashboard → **Analytics & Logs → Web Analytics → Add a site** → hostname `basil.rhinelab.ai`.
 2. Choose the **JS snippet** option and copy the `token` value.
-3. In `public/index.html`, replace `CF_WEB_ANALYTICS_TOKEN` (bottom of file) with that token, commit, push.
+3. In `public/index.html`, the token is set at the bottom of the file (replace it there if the site is ever re-created).
 4. Visits appear in Cloudflare → Web Analytics within a few minutes. Privacy-friendly: no cookies, no consent banner needed.
 
 ## Open placeholders in the page
